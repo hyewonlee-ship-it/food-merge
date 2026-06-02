@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Merge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🍳 Food Merge</h1>
+      <div id="score-board">
+        <span>점수: <strong id="score">0</strong></span>
+        <span>최고: <strong id="best-score">0</strong></span>
+      </div>
+    </header>
+
+    <div id="next-item-area">
+      <span>다음</span>
+      <div id="next-item" class="item"></div>
+    </div>
+
+    <div id="board-container">
+      <canvas id="board"></canvas>
+    </div>
+
+    <div id="merge-log"></div>
+
+    <div id="chain-guide">
+      <div id="chain-label">합성 체인</div>
+      <div id="chain-items"></div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

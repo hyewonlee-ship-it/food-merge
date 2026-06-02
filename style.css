@@ -1,0 +1,145 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #1a1a2e;
+  color: #eee;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+#app {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 { font-size: 1.4rem; }
+
+#score-board {
+  display: flex;
+  gap: 16px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+#score-board strong { color: #fff; }
+
+#next-item-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+#next-item {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  border: 2px solid #444;
+}
+
+#board-container {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #333;
+  background: #16213e;
+  cursor: crosshair;
+}
+
+#board { display: block; width: 100%; }
+
+#merge-log {
+  width: 100%;
+  min-height: 28px;
+  text-align: center;
+  font-size: 1.05rem;
+  color: #ffd700;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* ─── 합성 체인 가이드 ─────────────────────────────────────── */
+#chain-guide {
+  width: 100%;
+  background: #0f172a;
+  border: 1px solid #2a2a4a;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+#chain-label {
+  font-size: 0.72rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+#chain-items {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+#chain-items::-webkit-scrollbar { display: none; }
+
+.chain-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+  opacity: 0.5;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.chain-cell.unlocked {
+  opacity: 1;
+}
+
+.chain-cell.latest {
+  transform: scale(1.15);
+  opacity: 1;
+}
+
+.chain-cell img {
+  object-fit: contain;
+}
+
+.chain-cell .chain-name {
+  font-size: 0.6rem;
+  color: #aaa;
+  white-space: nowrap;
+}
+
+.chain-cell .chain-score {
+  font-size: 0.58rem;
+  color: #666;
+}
+
+.chain-arrow {
+  color: #444;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+  padding-bottom: 14px;
+}
